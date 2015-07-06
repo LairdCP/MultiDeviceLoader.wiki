@@ -34,7 +34,7 @@ Specifies the path and filename to a port configuration file (not needed if Port
 
 ###Port=n
 
-Specifies a port to use (can be specified multiple times for additional ports), Windows: COM[1-255], Linux: /dev/[device] (not needed if PortFile=n is used)
+Specifies a port to use (can be specified multiple times for additional ports), Windows: COM[1-255], Linux: /dev/[device] \(not needed if PortFile=n is used)
 
 ###Verbose=n
 
