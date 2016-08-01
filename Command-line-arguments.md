@@ -47,3 +47,11 @@ Specifies if any file verification should be performed: 0 = none, 1 = checks fil
 ###XCompDir=n
 
 Specifies the directory to XCompilers (Windows only), needs to end with a slash and should use forward slashes, e.g. D:/directory/
+
+###AllowPortFail=n
+
+Specifies what happens if a port fails to open: 1 = continue running if some ports fail to open, 0 = quit program if any ports fail to open (default)
+
+###FWRHSize=n
+
+Number of bytes to write per line to target devices. If a BL620-US is being used on GNU/Linux then setting this value to 50 might be required (default is 72, must be a multiple of 2).
