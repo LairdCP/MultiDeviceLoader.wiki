@@ -42,7 +42,7 @@ Specifies the verbosity of the output: 0 = none, 1 = normal, 2 = extra
 
 ###Verify=n
 
-Specifies if any file verification should be performed: 0 = none, 1 = checks file exists on module after download
+Specifies if any file verification should be performed: 0 = none, 1 = checks file exists on module after download, 2 = check using checksum, 3 = checks file exists on module and checks using checksum
 
 ###XCompDir=n
 
@@ -55,3 +55,11 @@ Specifies what happens if a port fails to open: 1 = continue running if some por
 ###FWRHSize=n
 
 Number of bytes to write per line to target devices. If a BL620-US is being used on GNU/Linux then setting this value to 50 might be required (default is 72, must be a multiple of 2).
+
+###OpenMode
+
+Specifies how files are opened on modules: 0 = open files normally (will fail if file already exists), 1 = delete file before opening
+
+###DownloadCheck
+
+Specifies if download progress is checked whilst downloading to modules: 0 = do not check download progress (pre-v1.04 behaviour), 1 = check for error responses when downloading files (recommended)
