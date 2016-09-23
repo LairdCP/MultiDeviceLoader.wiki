@@ -14,3 +14,9 @@ By default, the exit codes and their meanings are as follows:
 	#define ERROR_CODE_FILE_NOT_DOWNLOADED          9  //Exit code if the file is missing from one or more of the modules
 	#define ERROR_CODE_PORT_OPEN_FAILED             10 //Exit code if a port failed to opened and AllowPortFail is set to 0 or not set
 	#define ERROR_CODE_NO_PARAMETERS                11 //Exit code if no parameters was supplied to the program
+	#define ERROR_CODE_CHECKSUM_ERROR               12 //Exit code if an unknown response was returned whilst checking the module checksum
+	#define ERROR_CODE_CHECKSUM_FAIL                13 //Exit code if module checksum does not match
+	#define ERROR_CODE_DOWNLOAD_ERROR               14 //Exit code if an unknown response was returned whilst downloading a file to the module
+	#define ERROR_CODE_DOWNLOAD_FAIL                15 //Exit code if an error was returned during a download
+	#define ERROR_CODE_FILECLOSE_ERROR              16 //Exit code if an unknown response was returned whilst closing a file handle
+	#define ERROR_CODE_FILECLOSE_FAIL               17 //Exit code if an error was returned whilst closing a file handle
