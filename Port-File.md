@@ -16,4 +16,4 @@ A Linux equivalent:
 	...
 	Port5=/dev/ttyUSB129
 
-Up to 10 ports may be present in the file, Port1-Port10.
+Up to 12 ports may be present in the file, Port1-Port12.
